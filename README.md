@@ -9,3 +9,5 @@ Interactive API documentation is available via Swagger UI:
 1. Start the server (e.g., `./mvnw spring-boot:run` or `./gradlew bootRun`).
 2. Open the Swagger link to explore and test API endpoints.
 3. Send requests and view responses directly from the UI.
+
+> Make sure the server is running before testing.
