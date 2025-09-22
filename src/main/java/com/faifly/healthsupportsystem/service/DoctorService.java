@@ -6,7 +6,7 @@ import com.faifly.healthsupportsystem.repository.DoctorRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
-import static com.faifly.healthsupportsystem.common.Constants.*;
+import static com.faifly.healthsupportsystem.common.Constants.NOT_FOUND_DOCTOR;
 
 @Service
 @RequiredArgsConstructor
